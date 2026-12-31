@@ -1,24 +1,21 @@
 {
   "compilerOptions": {
     "lib": ["dom", "DOM.Iterable", "esnext"],
-    "typeRoots": ["./ts-declarations", "./node_modules/@types"],
+    "types": ["bun"],
     "jsx": "react-native",
     "target": "esnext",
     "moduleResolution": "bundler",
     "module": "esnext",
     "moduleDetection": "force",
     "esModuleInterop": true,
-    "declaration": true,
+    "noEmit": true,
     "skipLibCheck": true,
     "strict": true,
     "noFallthroughCasesInSwitch": true,
     "noPropertyAccessFromIndexSignature": false,
     "noImplicitReturns": true,
     "noUnusedLocals": true,
-    "noUnusedParameters": false,
-    "rootDir": "./src",
-    "outDir": "./build"
+    "noUnusedParameters": false
   },
-  "include": ["./src"],
-  "exclude": ["**/__mocks__/*", "**/__tests__/*"]
+  "include": ["./src"]
 }

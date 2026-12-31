@@ -14,7 +14,7 @@ export type VideoSource = {
   uri: string;
 };
 
-/** Props accepted by the {@linkcode MockLivePhoto} component. */
+/** Props accepted by the `MockLivePhoto` component. */
 export interface MockLivePhotoProps extends ViewProps {
   /** Cover image displayed before and after playback. */
   source: ImageSourcePropType;
@@ -35,6 +35,3 @@ export interface MockLivePhotoProps extends ViewProps {
   /** Called once per error code for each source pair. */
   onError?: (error: MockLivePhotoError) => void;
 }
-
-// Imported only for the API documentation link above.
-import type { MockLivePhoto } from './MockLivePhoto';
